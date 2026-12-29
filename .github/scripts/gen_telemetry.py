@@ -71,14 +71,14 @@ def collect_stats(username: str, token: str | None) -> dict[str, object]:
 
 def render_svg(stats: dict[str, object], theme: str) -> str:
     dark = theme == "dark"
-    bg = "#0d1117" if dark else "#ffffff"
-    panel = "#161b22" if dark else "#f6f8fa"
-    border = "#30363d" if dark else "#d0d7de"
-    divider = "#21262d" if dark else "#e5e9ef"
-    fg = "#f0f6fc" if dark else "#1f2328"
-    muted = "#8b949e" if dark else "#59636e"
-    accent = "#58a6ff" if dark else "#0969da"
-    dot = "#3fb950" if dark else "#1a7f37"
+    bg = "#0D1117" if dark else "#FFFFFF"
+    panel = "#161B22" if dark else "#F8FAFC"
+    border = "#30363D" if dark else "#E2E8F0"
+    divider = "#21262D" if dark else "#E2E8F0"
+    fg = "#F0F6FC" if dark else "#0F172A"
+    muted = "#8B949E" if dark else "#475569"
+    accent = "#F87171" if dark else "#C83226"
+    dot = "#58A6FF" if dark else "#0F172A"
 
     langs_str = " · ".join(str(x) for x in stats["top_langs"])  # type: ignore[index]
     repos_str = f"{stats['public_repos']} Public Repos"
@@ -129,12 +129,12 @@ def main() -> int:
         print(f"Warning: falling back to verified baseline stats ({exc})")
         stats = {
             "username": args.user,
-            "public_repos": 33,
+            "public_repos": 8,
             "total_stars": 70,
             "total_forks": 23,
-            "top_langs": ["Python", "HTML", "JavaScript", "TypeScript"],
-            "latest_repo": "wechat-agent-bridge",
-            "latest_date": "2026-12-26",
+            "top_langs": ["Python", "TypeScript", "C", "PowerShell"],
+            "latest_repo": "shisisishi.github.io",
+            "latest_date": "2026-12-30",
             "synced_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d UTC"),
         }
 

@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="https://shisisishi.github.io/"><img src="https://img.shields.io/badge/Portfolio-shisisishi.github.io-0969da?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://shisisishi.github.io/"><img src="https://img.shields.io/badge/Portfolio-shisisishi.github.io-C83226?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://space.bilibili.com/3747589977542186"><img src="https://img.shields.io/badge/Bilibili-%E5%8D%81%E5%9B%9B%E5%9B%9B%E5%8D%81%E6%9F%BF%E5%AD%90-24292f?style=flat-square&logo=bilibili&logoColor=00a1d6" alt="Bilibili"></a>
   <a href="https://www.youtube.com/@xinglingwang-o8r"><img src="https://img.shields.io/badge/YouTube-%40xinglingwang--o8r-24292f?style=flat-square&logo=youtube&logoColor=ff0000" alt="YouTube"></a>
   <a href="https://x.com/shisisisshizi"><img src="https://img.shields.io/badge/X-%40shisisisshizi-24292f?style=flat-square&logo=x&logoColor=white" alt="X"></a>
@@ -51,7 +51,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>Embedded PCB &amp; Robotics Control Stack &nbsp;<code>Hardware · STM32 · CV</code></h4>
-      <p><b>C1 Mainboard P1.2</b> (<code>98×96 mm</code> 2-layer STM32F103 + DRV8701E PCB, 0 ERC/DRC, 83.2% JLC Basic SMD, manufactured), <b>NUETIAC-2027</b> (STM32F407 + 6× CAN steppers + 6-color cylinder CV <code>55/55</code> / <code>3.2 px</code> error), <b>J.A.R.V.I.S. BCI × SO-101</b> (<code>3.41 ms</code> EEG/EMG DSP, 15/15 ERC + 12/12 fault tests), plus <a href="https://github.com/shisisishi/stm32-learning-notes"><code>stm32-learning-notes</code></a> (1★), <a href="https://github.com/shisisishi/vision-assessment"><code>vision-assessment</code></a> (<code>1.3 ms/frame</code> armor CV, <code>0.81 px</code> calib, 490/490 serial frames), and <a href="https://github.com/shisisishi/esp32-mg90s"><code>esp32-mg90s</code></a>.</p>
+      <p><b>C1 Mainboard P1.2</b> (<code>98×96 mm</code> 2-layer STM32F103 + DRV8701E PCB, 0 ERC/DRC, 83.2% JLC Basic SMD, manufactured), <b>NUETIAC-2027</b> (STM32F407 + 6× CAN steppers + 6-color cylinder CV <code>55/55</code> / <code>3.2 px</code> error), <b>J.A.R.V.I.S. BCI × SO-101</b> (<code>3.41 ms</code> EEG/EMG DSP, 15/15 ERC + 12/12 fault tests), plus open-source <a href="https://github.com/shisisishi/stm32-learning-notes"><code>stm32-learning-notes</code></a> (1★) and <a href="https://github.com/shisisishi/vision-assessment"><code>vision-assessment</code></a> (<code>1.3 ms/frame</code> armor CV, <code>0.81 px</code> calib, 490/490 serial frames).</p>
       <sub><b>Stack:</b> STM32F1/F4/G4 · KiCad / EasyEDA · CAN · PID · OpenCV · AprilTag</sub>
     </td>
     <td width="50%" valign="top">
@@ -68,8 +68,8 @@
     </td>
     <td width="50%" valign="top">
       <h4>Creative Engineering, 3D Worlds &amp; Indie Games &nbsp;<code>3D · Games · Media</code></h4>
-      <p><b>6 Douyin Mini-Site H5/Three.js games</b> (submitted <i>StickRush</i> + uploaded 3D draft <i>cream-studio</i>, 0 missing CJK glyphs, dual-DPR QA), <b>BJTU 1:2 OSM 3D Campus Island</b> (<code>1.68 MiB</code> GLB, 25,248 tris, WowLand 554 plays), <code>suotou_engine</code> (ONNX + DIS optical-flow zero-border head-lock), native <b>3840×3840 60fps</b> Blender 5.2 MV (<a href="https://www.bilibili.com/video/BV1AgmZzBEiF/"><code>BV1AgmZzBEiF</code></a>), plus <a href="https://github.com/shisisishi/pip-pixel-quest"><code>pip-pixel-quest</code></a> and <a href="https://github.com/shisisishi/debate-notes"><code>debate-notes</code></a> (2★, Electron + React + SQLite).</p>
-      <sub><b>Links:</b> <a href="https://shisisishi.github.io/pip-pixel-quest/">Play Pip Quest ↗</a> · <a href="https://shisisishi.github.io/persistence-of-memory/">3D Scene ↗</a> · <a href="https://shisisishi.github.io/project-showcase/">Archive ↗</a></sub>
+      <p><b>6 Douyin Mini-Site H5/Three.js games</b> (submitted <i>StickRush</i> + uploaded 3D draft <i>cream-studio</i>, 0 missing CJK glyphs, dual-DPR QA), <b>BJTU 1:2 OSM 3D Campus Island</b> (<code>1.68 MiB</code> GLB, 25,248 tris, WowLand 554 plays), <code>suotou_engine</code> (ONNX + DIS optical-flow zero-border head-lock), native <b>3840×3840 60fps</b> Blender 5.2 MV (<a href="https://www.bilibili.com/video/BV1AgmZzBEiF/"><code>BV1AgmZzBEiF</code></a>), and <a href="https://github.com/shisisishi/debate-notes"><code>debate-notes</code></a> (2★, offline Electron + React + TypeScript + SQLite desktop app, v1.0.0 release).</p>
+      <sub><b>Links:</b> <a href="https://github.com/shisisishi/debate-notes">Debate Notes ↗</a> · <a href="https://www.bilibili.com/video/BV1AgmZzBEiF/">4K60 MV ↗</a> · <a href="https://shisisishi.github.io/">Full Portfolio ↗</a></sub>
     </td>
   </tr>
 </table>
@@ -106,10 +106,10 @@
 
 | Layer | Core Stack & Engineering Tooling |
 | :--- | :--- |
-| **Hardware & Embedded** | `C (C99)` · `STM32F103 / F407 / G474` · `ESP32` · `KiCad / EasyEDA Pro (2-Layer PCB & SMT)` · `CAN / PCAN-USB (1 Mbps)` · `PID & Feedforward` · `DRV8701E / TB6612 / ZDT Steppers` · `Linker Hand O6` · `SolidWorks` · `Multi-Color 3D Printing` |
+| **Hardware & Embedded** | `C (C99)` · `STM32F103 / F407 / G474` · `KiCad / EasyEDA Pro (2-Layer PCB & SMT)` · `CAN / PCAN-USB (1 Mbps)` · `PID & Feedforward` · `DRV8701E / TB6612 / ZDT Steppers` · `Linker Hand O6` · `SolidWorks` · `Multi-Color 3D Printing` |
 | **Edge AI, CV & XR** | `Python` · `ONNX Runtime (INT8)` · `InsightFace / MediaPipe / OpenCV / AprilTag` · `Zipformer Streaming ASR` · `RayNeo X3 Pro / VITURE XR HUD` · `Android (Java / Camera2 / BLE / RFCOMM)` · `EEG/EMG Bio-Signal DSP` · `Raspberry Pi` |
 | **Agentic & Systems** | `Node.js ESM` · `TypeScript` · `Rust` · `MCP (Model Context Protocol)` · `Multi-Agent Orchestration` · `SQLite WAL / FTS5 / SQLCipher 4` · `PySide6 / Electron` · `Win32 / DPAPI` · `Playwright` · `Docker / Linux (WSL2)` |
-| **Creative & Distribution** | `Blender 5.2 (Cycles OptiX / Python)` · `Three.js / WebGL / Canvas 2D` · `Phaser 3` · `Remotion` · `Manim` · `FFmpeg (NVENC)` · `Local VoxCPM2 / Faster-Whisper` · `Multi-Platform Publishing Automation` |
+| **Creative & Distribution** | `Blender 5.2 (Cycles OptiX / Python)` · `Three.js / WebGL / Canvas 2D` · `Remotion` · `FFmpeg (NVENC)` · `Local VoxCPM2 / Faster-Whisper` · `Multi-Platform Publishing Automation` |
 
 ---
 

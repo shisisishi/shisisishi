@@ -1,84 +1,83 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Xingling Wang (@shisisishi) — Hardware × Edge AI × Multi-Agent Systems">
   <defs>
     <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#d0d7de" opacity="0.9"/>
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.85"/>
     </pattern>
     <linearGradient id="bg-grad-light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="65%" stop-color="#f9fbfd"/>
-      <stop offset="100%" stop-color="#f3f6fa"/>
-    </linearGradient>
-    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0969da"/>
-      <stop offset="100%" stop-color="#1a7f37"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#FCFDFE"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
     <clipPath id="card-clip-light">
-      <rect x="0.5" y="0.5" width="1199" height="219" rx="14"/>
+      <rect x="0.5" y="0.5" width="1199" height="219" rx="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#card-clip-light)">
-    <!-- Base canvas -->
+    <!-- Clean Editorial Paper Base -->
     <rect x="0" y="0" width="1200" height="220" fill="url(#bg-grad-light)"/>
-    <!-- Subtle engineering dot grid on right half -->
+    <!-- Subtle Engineering Dot Grid on Right Third -->
     <rect x="740" y="0" width="460" height="220" fill="url(#dot-grid-light)"/>
-    <!-- Left precision accent bar -->
-    <rect x="0" y="0" width="5" height="220" fill="url(#accent-bar-light)"/>
+    <!-- Signature Top Industrial Split Bar (24% Crimson #C83226 + 76% Deep Navy #0F172A) -->
+    <rect x="0" y="0" width="288" height="6" fill="#C83226"/>
+    <rect x="288" y="0" width="912" height="6" fill="#0F172A"/>
 
     <!-- Subtle PCB / Hardware-AI Schematic Motif (Right Third) -->
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <!-- Outer blueprint corner markers -->
-      <path d="M 1152 18 L 1180 18 L 1180 46" stroke="#d0d7de" stroke-width="1.2"/>
-      <path d="M 1152 202 L 1180 202 L 1180 174" stroke="#d0d7de" stroke-width="1.2"/>
+      <!-- Blueprint corner ticks -->
+      <path d="M 1152 22 L 1180 22 L 1180 50" stroke="#CBD5E1" stroke-width="1.2"/>
+      <path d="M 1152 200 L 1180 200 L 1180 172" stroke="#CBD5E1" stroke-width="1.2"/>
 
       <!-- Orthogonal 45-degree PCB traces -->
-      <path d="M 800 52 L 866 52 L 888 74 L 950 74" stroke="#0969da" stroke-width="1.6" opacity="0.45"/>
-      <path d="M 822 72 L 858 72 L 878 92 L 950 92" stroke="#c8d1da" stroke-width="1.3"/>
-      <path d="M 790 110 L 950 110" stroke="#0969da" stroke-width="1.5" opacity="0.35"/>
-      <path d="M 822 148 L 858 148 L 878 128 L 950 128" stroke="#c8d1da" stroke-width="1.3"/>
-      <path d="M 800 168 L 866 168 L 888 146 L 950 146" stroke="#1a7f37" stroke-width="1.6" opacity="0.45"/>
+      <path d="M 800 54 L 866 54 L 888 76 L 950 76" stroke="#C83226" stroke-width="1.7" opacity="0.65"/>
+      <path d="M 822 74 L 858 74 L 878 94 L 950 94" stroke="#CBD5E1" stroke-width="1.3"/>
+      <path d="M 790 112 L 950 112" stroke="#0F172A" stroke-width="1.5" opacity="0.45"/>
+      <path d="M 822 150 L 858 150 L 878 130 L 950 130" stroke="#CBD5E1" stroke-width="1.3"/>
+      <path d="M 800 170 L 866 170 L 888 148 L 950 148" stroke="#1D4E89" stroke-width="1.6" opacity="0.55"/>
 
       <!-- Outgoing right traces -->
-      <path d="M 1062 84 L 1114 84 L 1134 64 L 1168 64" stroke="#c8d1da" stroke-width="1.3"/>
-      <path d="M 1062 110 L 1168 110" stroke="#0969da" stroke-width="1.6" opacity="0.45"/>
-      <path d="M 1062 136 L 1114 136 L 1134 156 L 1168 156" stroke="#1a7f37" stroke-width="1.4" opacity="0.4"/>
+      <path d="M 1062 86 L 1114 86 L 1134 66 L 1168 66" stroke="#CBD5E1" stroke-width="1.3"/>
+      <path d="M 1062 112 L 1168 112" stroke="#C83226" stroke-width="1.6" opacity="0.6"/>
+      <path d="M 1062 138 L 1114 138 L 1134 158 L 1168 158" stroke="#0F172A" stroke-width="1.4" opacity="0.4"/>
 
       <!-- MCU / Edge AI SoC Die Package -->
-      <rect x="950" y="54" width="112" height="112" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
-      <rect x="964" y="68" width="84" height="84" rx="6" fill="#f6f8fa" stroke="#0969da" stroke-width="1.1" opacity="0.75"/>
+      <rect x="950" y="56" width="112" height="112" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+      <rect x="964" y="70" width="84" height="84" rx="6" fill="#F8FAFC" stroke="#C83226" stroke-width="1.15" opacity="0.8"/>
       <!-- Pin-1 orientation mark -->
-      <circle cx="974" cy="78" r="2.8" fill="#0969da"/>
+      <circle cx="974" cy="80" r="2.8" fill="#C83226"/>
       <!-- Top & bottom QFP pins -->
-      <path d="M 976 44 L 976 54 M 994 44 L 994 54 M 1012 44 L 1012 54 M 1030 44 L 1030 54 M 1048 44 L 1048 54" stroke="#8c959f" stroke-width="2"/>
-      <path d="M 976 166 L 976 176 M 994 166 L 994 176 M 1012 166 L 1012 176 M 1030 166 L 1030 176 M 1048 166 L 1048 176" stroke="#8c959f" stroke-width="2"/>
+      <path d="M 976 46 L 976 56 M 994 46 L 994 56 M 1012 46 L 1012 56 M 1030 46 L 1030 56 M 1048 46 L 1048 56" stroke="#64748B" stroke-width="2"/>
+      <path d="M 976 168 L 976 178 M 994 168 L 994 178 M 1012 168 L 1012 178 M 1030 168 L 1030 178 M 1048 168 L 1048 178" stroke="#64748B" stroke-width="2"/>
 
       <!-- Trace via pads -->
-      <circle cx="800" cy="52" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
-      <circle cx="790" cy="110" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
-      <circle cx="800" cy="168" r="3.5" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
-      <circle cx="1168" cy="64" r="3" fill="#c8d1da"/>
-      <circle cx="1168" cy="110" r="3.5" fill="#0969da"/>
-      <circle cx="1168" cy="156" r="3" fill="#1a7f37"/>
+      <circle cx="800" cy="54" r="3.5" fill="#FFFFFF" stroke="#C83226" stroke-width="1.6"/>
+      <circle cx="790" cy="112" r="3.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+      <circle cx="800" cy="170" r="3.5" fill="#FFFFFF" stroke="#1D4E89" stroke-width="1.5"/>
+      <circle cx="1168" cy="66" r="3" fill="#CBD5E1"/>
+      <circle cx="1168" cy="112" r="3.5" fill="#C83226"/>
+      <circle cx="1168" cy="158" r="3" fill="#0F172A"/>
     </g>
 
     <!-- Die typography -->
-    <text x="1006" y="106" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">EDGE·AI</text>
-    <text x="1006" y="123" text-anchor="middle" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">PCB × MCP</text>
-    <text x="1006" y="138" text-anchor="middle" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8">REV 2026</text>
+    <text x="1006" y="108" text-anchor="middle" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">EDGE·AI</text>
+    <text x="1006" y="125" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">PCB × MCP</text>
+    <text x="1006" y="140" text-anchor="middle" fill="#C83226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.8">REV 2026</text>
 
-    <!-- Left Typographic Hierarchy -->
-    <text x="48" y="48" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">HARDWARE × EDGE AI × MULTI-AGENT SYSTEMS</text>
+    <!-- Left Editorial Typographic Hierarchy -->
+    <rect x="48" y="34" width="18" height="18" rx="3" fill="#C83226"/>
+    <text x="57" y="47" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">00</text>
+    <text x="76" y="47" fill="#C83226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">HARDWARE × EDGE AI × MULTI-AGENT SYSTEMS</text>
 
-    <text x="48" y="96" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">Xingling Wang · 王兴领 <tspan fill="#59636e" font-size="22" font-weight="500">(@shisisishi)</tspan></text>
+    <text x="48" y="98" fill="#0F172A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.5">Xingling Wang · 王兴领 <tspan fill="#475569" font-size="22" font-weight="500">(@shisisishi)</tspan></text>
 
-    <text x="48" y="134" fill="#424a53" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">From STM32 PCBs &amp; Edge-AI Smart Glasses to Autonomous Multi-Agent &amp; Media Systems</text>
+    <text x="48" y="135" fill="#334155" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">From STM32 PCBs &amp; Edge-AI Smart Glasses to Autonomous Multi-Agent &amp; Media Systems</text>
 
-    <!-- Status Pill -->
-    <rect x="48" y="158" width="540" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="68" cy="174" r="4.5" fill="#1a7f37"/>
-    <text x="82" y="178.5" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">Beijing · BJTU Automation Honors · Open to Hard-Tech &amp; AI Collabs</text>
+    <!-- Editorial Status Pill -->
+    <rect x="48" y="159" width="548" height="32" rx="6" fill="#FEF8F7" stroke="#FECACA" stroke-width="1"/>
+    <circle cx="68" cy="175" r="4.5" fill="#C83226"/>
+    <text x="82" y="179.5" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Beijing · BJTU Automation Honors · Open to Hard-Tech &amp; AI Collabs</text>
   </g>
 
-  <!-- Crisp outer border -->
-  <rect x="0.5" y="0.5" width="1199" height="219" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+  <!-- Crisp outer editorial hairline -->
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1"/>
 </svg>
