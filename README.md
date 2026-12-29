@@ -113,8 +113,16 @@ Treating technical storytelling and multi-platform distribution as first-class p
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shisisishi/shisisishi/output/telemetry-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shisisishi/shisisishi/output/telemetry-light.svg">
     <img alt="GitHub Live Telemetry" src="./assets/telemetry-light.svg" width="100%">
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shisisishi/shisisishi/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shisisishi/shisisishi/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/shisisishi/shisisishi/output/github-snake.svg" width="100%">
   </picture>
 </div>
