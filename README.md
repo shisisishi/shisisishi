@@ -76,6 +76,32 @@
 
 ---
 
+### Hardware & Bench Proof
+
+<table width="100%">
+  <tr>
+    <td width="27%" align="center" valign="top">
+      <img src="./assets/hw-c1-mainboard-pcb.jpg" alt="C1 Mainboard P1.2 — 98×96 mm 2-layer STM32F103 PCB 3D Render" width="100%">
+      <br>
+      <sub><b>C1 Mainboard P1.2</b> · 98×96 mm 2-layer STM32F103 PCB · 0 ERC/DRC · 83.2% JLC Basic SMT</sub>
+    </td>
+    <td width="73%" align="center" valign="top">
+      <img src="./assets/hw-stm32-bench.jpg" alt="STM32F103 CAN 500 kbps motor rig, 115200 bps dual-board UART/OLED, and 4× encoder 119.1–119.9 rpm PID bench" width="100%">
+      <br>
+      <sub><b>STM32F103 Bench Bring-Up</b> · CAN 500 kbps motor rig · 115.2 kbps dual-board UART/OLED · 4× quadrature encoder (2,496 counts/rev) 119.1–119.9 rpm closed-loop PID</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <img src="./assets/hw-pcb-vision-cad.jpg" alt="BNGU 5-Track Proof: Soldered 96×70 mm PCB, 61-part SolidWorks self-locking gripper, 0.81 px calibration, and 1.3 ms/frame AprilTag pose" width="100%">
+      <br>
+      <sub><b>BNGU RoboMaster All-5-Track Hardware · CAD · Vision Proof</b> · Soldered &amp; lit 96×70 mm PCB (69× LEDs, 0/92 DRC) · 61-part SolidWorks self-locking gripper (0 interference) · 0.81 px RMS calibration · 1.3 ms/frame AprilTag 6-DoF pose across 1,137 frames</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Technical Capability Matrix
 
 | Layer | Core Stack & Engineering Tooling |
