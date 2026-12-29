@@ -11,7 +11,7 @@
   <a href="https://space.bilibili.com/3747589977542186"><img src="https://img.shields.io/badge/Bilibili-%E5%8D%81%E5%9B%9B%E5%9B%9B%E5%8D%81%E6%9F%BF%E5%AD%90-24292f?style=flat-square&logo=bilibili&logoColor=00a1d6" alt="Bilibili"></a>
   <a href="https://www.youtube.com/@xinglingwang-o8r"><img src="https://img.shields.io/badge/YouTube-%40xinglingwang--o8r-24292f?style=flat-square&logo=youtube&logoColor=ff0000" alt="YouTube"></a>
   <a href="https://x.com/shisisisshizi"><img src="https://img.shields.io/badge/X-%40shisisisshizi-24292f?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.xiaohongshu.com/user/profile/5fb796950000000001003b3c"><img src="https://img.shields.io/badge/Xiaohongshu-%E5%8D%81%E5%9B%9B%E5%9B%9B%E5%8D%81%E6%9F%BF%E5%AD%90-24292f?style=flat-square&logo=xiaohongshu&logoColor=ff2442" alt="Xiaohongshu"></a>
+  <a href="https://www.kuaishou.com/profile/3xwi3c9nzbg3df6"><img src="https://img.shields.io/badge/Kuaishou-%E5%8D%81%E5%9B%9B%E5%9B%9B%E5%8D%81%E6%9F%BF%E5%AD%90-24292f?style=flat-square&logo=kuaishou&logoColor=ff4906" alt="Kuaishou"></a>
   <a href="https://gitee.com/shisisishi"><img src="https://img.shields.io/badge/Gitee-shisisishi-24292f?style=flat-square&logo=gitee&logoColor=c71d23" alt="Gitee"></a>
 </p>
 
@@ -27,8 +27,8 @@
 
 ### Builder Snapshot
 
-- **Hardware-to-Agent & Growth Full Stack:** Undergraduate in **Automation (Intelligent Systems & Smart Manufacturing, English Honors Track)** at **Beijing Jiaotong University (BJTU)**, shipping end-to-end across STM32/PCB hardware, on-device AI wearables, local-first MCP/Agent tooling, and cross-platform tech self-media (**`1,100+` followers · `15,000+` likes**).
-- **Verified Shipping & Funding Velocity:** Won **1st Prize** at Rebuild-Z × GEIA 48h Embodied AI Hackathon and secured **¥100K funding** for **VISION ONE** (`Memory eXe v1.1.0` approved & live); shipped [`wechat-agent-bridge`](https://github.com/shisisishi/wechat-agent-bridge) to **67★ / 23 forks / 7 releases** (macOS Apple Silicon shipped 3 days after Issue `#2`, indexed on [Glama MCP](https://glama.ai/mcp/servers/shisisishi/wechat-agent-bridge) & [SkillsLLM](https://skillsllm.com/skill/wechat-agent-bridge)); cleared **5/5** BNGU RoboMaster tracks; scaled **`十四四十柿子`** to **44.9K** weekly Douyin views and **29.5K** peak YouTube views.
+- **Hardware-to-Agent & Growth Full Stack:** Undergraduate in **Automation (Intelligent Systems & Smart Manufacturing, English Honors Track)** at **Beijing Jiaotong University (BJTU)**, shipping end-to-end across STM32/PCB hardware, on-device AI wearables, local-first MCP/Agent tooling, and cross-platform tech self-media (**`2,980+` followers · `35,000+` likes & saves**).
+- **Verified Shipping & Funding Velocity:** Won **1st Prize** at Rebuild-Z × GEIA 48h Embodied AI Hackathon and secured **¥100K funding** for **VISION ONE** (`Memory eXe v1.1.0` approved & live); shipped [`wechat-agent-bridge`](https://github.com/shisisishi/wechat-agent-bridge) to **67★ / 23 forks / 7 releases** (macOS Apple Silicon shipped 3 days after Issue `#2`, indexed on [Glama MCP](https://glama.ai/mcp/servers/shisisishi/wechat-agent-bridge) & [SkillsLLM](https://skillsllm.com/skill/wechat-agent-bridge)); cleared **5/5** BNGU RoboMaster tracks; scaled **`十四四十柿子`** to a **172.6K-view** Kuaishou Hot List hit, **2,450-like** pinned Xiaohongshu OSS post, **44.9K** weekly Douyin views, and **29.5K** peak YouTube views.
 - **Open Collaboration:** Embodied AI & hard-tech founding teams, edge-AI wearables, deterministic MCP / agent infrastructure, robotics competitions, and tech-creator product launches.
 
 ---
@@ -67,9 +67,9 @@
       <sub><b>Stack:</b> OpenCV · MediaPipe · Rust · PyAV · scrcpy · Faster-Whisper · FastMCP</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>Tech Self-Media Matrix &amp; 3D/AI Media (<code>十四四十柿子</code>) &nbsp;<code>1,100+ Fans · 15K+ Likes</code></h4>
-      <p>Multi-platform tech &amp; AI creator matrix reaching <b>1,100+ followers</b> and <b>15,000+ likes</b> across 8+ channels: <b>Douyin</b> (879 fans / 9,410 likes / <b>44.9K</b> 7-day views, single hit 10.9K), <b>Bilibili</b> (184 fans / 5,605 likes), and <b>YouTube</b> (<b>32.2K+</b> views, single peak <b>29.5K</b>). Built BJTU 1:2 OSM 3D Campus (WowLand 554 plays), 4K60 Blender 5.2 MV (<a href="https://www.bilibili.com/video/BV1AgmZzBEiF/"><code>BV1AgmZzBEiF</code></a>), and <a href="https://github.com/shisisishi/debate-notes"><code>debate-notes</code></a> (2★, Electron + React + SQLite).</p>
-      <sub><b>Links:</b> <a href="https://space.bilibili.com/3747589977542186">Bilibili ↗</a> · <a href="https://github.com/shisisishi/debate-notes">Debate Notes ↗</a> · <a href="https://shisisishi.github.io/">Full Portfolio ↗</a></sub>
+      <h4>Tech Self-Media Matrix &amp; 3D/AI Media (<code>十四四十柿子</code>) &nbsp;<code>2,980+ Fans · 35K+ Likes</code></h4>
+      <p>Multi-platform tech &amp; AI creator matrix reaching <b>2,980+ followers</b> and <b>35,154 likes &amp; saves</b> across 5 verified platforms + domestic/global channels: <b>Kuaishou</b> (1.5K+ fans / 12.4K+ likes / <b>172.6K</b> Hot List hit), <b>Douyin</b> (879 fans / 9,410 likes / <b>44.9K</b> 7-day views), <b>Xiaohongshu</b> (385 fans / 7,739 likes &amp; saves / <b>2,450</b> likes on pinned OSS note), <b>Bilibili</b> (184 fans / 5,605 likes), and <b>YouTube</b> (<b>32.2K+</b> views, <b>29.5K</b> peak). Also built BJTU 1:2 OSM 3D Campus (WowLand 554 plays), 4K60 Blender MV (<a href="https://www.bilibili.com/video/BV1AgmZzBEiF/"><code>BV1AgmZzBEiF</code></a>), and <a href="https://github.com/shisisishi/debate-notes"><code>debate-notes</code></a> (2★, Electron + React + SQLite).</p>
+      <sub><b>Links:</b> <a href="https://www.kuaishou.com/profile/3xwi3c9nzbg3df6">Kuaishou ↗</a> · <a href="https://space.bilibili.com/3747589977542186">Bilibili ↗</a> · <a href="https://github.com/shisisishi/debate-notes">Debate Notes ↗</a> · <a href="https://shisisishi.github.io/">Full Portfolio ↗</a></sub>
     </td>
   </tr>
 </table>
@@ -114,16 +114,16 @@
 
 ### Creator & Self-Media Distribution Matrix (`十四四十柿子`)
 
-Verified cross-platform aggregate (Dec 2026): **`1,100+` followers · `15,064` (`15K+`) likes** across Douyin, Bilibili, YouTube & Xiaohongshu, plus active distribution on Kuaishou, WeChat Channels, X, Weibo & Zhihu:
+Verified 5-platform aggregate (Dec 2026): **`2,980+` followers (`2,979` verified) · `35,154` (`35K+`) likes & saves** across Kuaishou, Douyin, Xiaohongshu, Bilibili & YouTube, plus active distribution on X, Weibo, WeChat Channels & Zhihu:
 
-| Channel | Handle / Brand | Verified Public Link | Verified Traction & Flagship Links |
+| Channel | Handle / Brand | Verified Public Link / ID | Verified Traction & Flagship Links |
 | :--- | :--- | :--- | :--- |
+| **Kuaishou** | `十四四十柿子` (`3599790979`) | [kuaishou.com/profile/3xwi3c9nzbg3df6](https://www.kuaishou.com/profile/3xwi3c9nzbg3df6) | **1,500+ followers · 12.4K+ likes** — *《记得锁门》* hit **Kuaishou Hot List (172.6K views)**, pinned OSS tool 3.8K views · [`3x8hixm7txxwmeq`](https://www.kuaishou.com/short-video/3x8hixm7txxwmeq) |
 | **Douyin** | `十四四十柿子` (`55122247818`) | [BJTU 3D Campus Showcase ↗](https://v.douyin.com/MkoKs8jEjmw/) | **879 followers (+189 in 7d) · 9,410 likes · 44.9K 7-day views** (latest *《譬如我》* **10.9K views**) · WowLand 3D Campus (**554 plays**, #743) |
+| **Xiaohongshu** | `十四四十柿子` | `Rednote ID: 95055617499` | **385 followers · 7,739 likes & saves** — pinned *Open-Source WeChat To-Do* note **2,450 likes**, *《记得锁门》* 583 likes · [Counting Stars 3D MV](https://xhslink.com/o/6eS91qOZrgY) |
 | **Bilibili** | `十四四十柿子` | [space.bilibili.com/3747589977542186](https://space.bilibili.com/3747589977542186) | **184 total followers · 5,605 total likes** (Main 154 fans / 5,248 likes · [`柿子要`](https://space.bilibili.com/3494374837062050) 29 fans / 353 likes · [`是十四四十呐`](https://space.bilibili.com/3747605221738947) 1 fan / 4 likes) — [`BV1AgmZzBEiF`](https://www.bilibili.com/video/BV1AgmZzBEiF/) · [`BV11CSwzsE2Q`](https://www.bilibili.com/video/BV11CSwzsE2Q/) |
 | **YouTube** | `@xinglingwang-o8r` | [youtube.com/@xinglingwang-o8r](https://www.youtube.com/@xinglingwang-o8r) | **31 subscribers · 32.2K+ public views** — [Voxel Loop](https://youtu.be/9bPxzD4VzPc) (**1,418 views**), [Song of Youth](https://youtu.be/RqskEH2mSvI); [`@wang-v9x9f`](https://www.youtube.com/@wang-v9x9f) hit **29,523 views** ([video](https://youtu.be/kGp3UfHXbqk)), **1,226 views** ([video](https://youtu.be/h_KO-WTroAw)), [WeChat Studio Demo](https://youtu.be/E8_KDKB92Hk) |
-| **Xiaohongshu** | `柿子` / `十四四十柿子` | [xiaohongshu.com/user/profile/5fb79695...](https://www.xiaohongshu.com/user/profile/5fb796950000000001003b3c) | **6 followers · 49 likes & saves** — 12+ published visual/tech notes (incl. [Counting Stars 3D MV](https://xhslink.com/o/6eS91qOZrgY)) |
-| **X (Twitter)** | `@shisisisshizi` | [x.com/shisisisshizi](https://x.com/shisisisshizi) | Global English-captioned AI animations, 3D loops & open-source showcases (10 posts, 8 media) |
-| **Kuaishou & Weibo** | `十四四十柿子` | [Kuaishou ↗](https://www.kuaishou.com/profile/3xwi3c9nzbg3df6) · [Weibo ↗](https://weibo.com/u/9039377664) | 15+ Kuaishou public shorts ([`3x8hixm7txxwmeq`](https://www.kuaishou.com/short-video/3x8hixm7txxwmeq)), 6+ Weibo video posts; also active on **WeChat Channels** & **Zhihu** |
+| **X, Weibo & Domestic** | `@shisisisshizi` / `十四四十柿子` | [X ↗](https://x.com/shisisisshizi) · [Weibo ↗](https://weibo.com/u/9039377664) | Global English-captioned AI animations & OSS showcases (10 posts, 8 media), 6+ Weibo video posts; also active on **WeChat Channels** & **Zhihu** |
 
 ---
 
